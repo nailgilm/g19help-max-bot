@@ -1,0 +1,11 @@
+.env
+.env.*
+secrets/
+*.pem
+*.key
+*.crt
+*.sqlite3*
+substitutions.json
+generated/
+__pycache__/
+.pytest_cache/
